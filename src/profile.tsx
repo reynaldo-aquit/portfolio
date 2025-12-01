@@ -100,7 +100,8 @@ function profile() {
           <div className="mt-6 w-full">
             <h3 className="text-lg font-semibold mb-3 text-gray-800">Contact</h3>
             <div className="space-y-2 text-sm text-gray-600">
-              <p>📧 reynaldo@gmail.com</p>
+              <p>📞 +63 906 290 5452 , +63 938 763 3029</p>
+              <p>📧 aquit.reynaldo@gmail.com</p>
               <p>🔗 linkedin.com/in/reynaldo-aquit-70b715257/</p>
               <p>🐙 github.com/reynaldo-aquit</p>
             </div>
