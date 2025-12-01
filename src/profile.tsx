@@ -1,4 +1,4 @@
-import reactLogo from './assets/react.svg'
+import reactLogo from './assets/me.jpg'
 import './index.css'
 
 function profile() {
@@ -13,7 +13,7 @@ function profile() {
           </div>
           <div className="space-y-2">
             <h1 className="text-2xl font-bold text-gray-800 text-center">Reynaldo D. Aquit</h1>
-            <p className="text-blue-600 font-medium text-center">Software Engineer</p>
+            <p className="text-blue-600 font-medium text-center">Full-Stack Developer 🧑‍💻</p>
             <div className="mt-4 space-y-2 text-sm text-gray-600">
               <p>📍 Location: Philippines</p>
               <p>💼 Experience: 2+ years</p>

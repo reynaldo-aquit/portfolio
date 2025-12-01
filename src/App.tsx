@@ -4,8 +4,8 @@ import './index.css'
 function App() {
   // Sample data to demonstrate scrollable content
   const dashboardItems = [
-    { title: "Project Alpha", status: "In Progress", progress: 75 },
-    { title: "Project Beta", status: "Completed", progress: 100 },
+    { title: "GrowECommerce", status: "In Progress", progress: 75 },
+    { title: "My Little POS", status: "Production", progress: 98 },
     { title: "Project Gamma", status: "Planning", progress: 25 },
     { title: "Project Delta", status: "In Progress", progress: 60 },
     { title: "Project Epsilon", status: "Review", progress: 90 },
@@ -69,8 +69,8 @@ function App() {
             <div className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg p-6 border border-blue-200">
               <h3 className="font-semibold text-gray-800 mb-3">Recent Activity</h3>
               <div className="space-y-2 text-sm text-gray-600">
-                <p>• Completed code review for Project Beta</p>
-                <p>• Updated documentation for Project Alpha</p>
+                <p>• Completed code review for My Little POS</p>
+                <p>• Updated documentation for GrowECommerce</p>
                 <p>• Started planning phase for Project Eta</p>
                 <p>• Fixed critical bug in Project Delta</p>
               </div>
