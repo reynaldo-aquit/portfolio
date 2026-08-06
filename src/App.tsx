@@ -29,8 +29,8 @@ function App() {
     <div className="min-h-screen bg-gray-50">
       <div className="flex flex-col lg:flex-row gap-1 p-2 max-w-full mx-auto">
         {/* Profile Section */}
-        <div className="w-full lg:w-80 bg-white shadow-lg p-6">
-        <Profile />
+        <div className="w-full lg:w-80 bg-white shadow-lg rounded-lg overflow-hidden">
+          <Profile />
         </div>
 
         {/* Dashboard Section */}
