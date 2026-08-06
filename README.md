@@ -69,3 +69,44 @@ export default tseslint.config([
 ```
 ## DEPLOYMENT STEPS
 
+This project is deployed to **GitHub Pages** using the `gh-pages` package.
+
+### Prerequisites
+
+- Node.js installed
+- `gh-pages` available via `npx`
+- Git remote set to `https://github.com/reynaldo-aquit/portfolio.git`
+
+### Local Development
+
+```bash
+npm install       # Install dependencies
+npm run dev       # Start local dev server at http://localhost:5173
+```
+
+### Deploy to GitHub Pages
+
+Run the following command to build and publish to GitHub Pages:
+
+```bash
+npm run build && npx gh-pages -d dist
+```
+
+This will:
+1. **Build** the production bundle into `dist/` using Vite
+2. **Publish** the `dist/` folder to the `gh-pages` branch on GitHub
+
+### Live URL
+
+🌐 [https://reynaldo-aquit.github.io/portfolio/](https://reynaldo-aquit.github.io/portfolio/)
+
+### GitHub Pages Configuration
+
+In your GitHub repo, go to **Settings → Pages** and ensure:
+- **Source**: `Deploy from a branch`
+- **Branch**: `gh-pages` → `/ (root)`
+
+### Notes
+
+- The `base` in `vite.config.ts` is set to `/portfolio/` to match the GitHub Pages subpath.
+- The `homepage` field in `package.json` is set to `https://reynaldo-aquit.github.io/portfolio`.
