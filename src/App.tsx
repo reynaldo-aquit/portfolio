@@ -53,7 +53,7 @@ function App() {
             status: "In Progress",
             progress: 75,
             link: "https://growecommerce.com",
-            thumbnail: "https://api.microlink.io/?url=https%3A%2F%2Fgrowecommerce.com&screenshot=true&meta=false&embed=screenshot.url",
+            thumbnail: "https://image.thum.io/get/png/width/600/crop/800/noanimate/https://www.growecommerce.com/pricing",
         },
         {
             title: "My Little POS",
